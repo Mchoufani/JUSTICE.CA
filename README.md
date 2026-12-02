@@ -2,7 +2,7 @@
 
 Clic.JUSTICE.CA — Sources juridiques fédérales et provinciales du Canada : sous construction.
 
-Application Windows : un panneau collé au-dessus de la barre des tâches, ouvert par l'icône de la balance.
+Application Windows : un panneau collé au-dessus de la barre des tâches, ouvert par l'icône du palais de justice.
 Lois fédérales et provinciales, droits, accès à l'information, preuve, sécurité routière, plaintes,
 traités internationaux, accords économiques et protection des renseignements.
 Tapez votre question : les sujets s'allument, un clic ouvre la source officielle.
