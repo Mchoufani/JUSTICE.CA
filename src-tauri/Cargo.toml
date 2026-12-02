@@ -1,6 +1,6 @@
 [package]
 name = "justice-ca"
-version = "1.0.0"
+version = "1.0.1"
 description = "JUSTICE.CA"
 edition = "2021"
 

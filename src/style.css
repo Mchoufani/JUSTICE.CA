@@ -34,7 +34,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   padding: 12px 0 10px;
 }
 .marque { display: flex; align-items: center; gap: 8px; font-weight: 700; letter-spacing: .5px; font-size: 15px; }
-.marque img { width: 24px; height: 24px; }
+.marque img { width: 28px; height: 28px; padding: 2px; background: #e6e8ec; border-radius: 7px; } /* logo noir et blanc visible sur fond sombre */
 .marque b { color: var(--jaune); font-weight: 700; }
 
 .recherche {
