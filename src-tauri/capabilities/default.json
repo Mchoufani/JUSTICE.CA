@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Ce que la page du panneau a le droit de faire",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

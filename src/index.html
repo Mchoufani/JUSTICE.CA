@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JUSTICE.CA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="barre">
+  <div class="marque"><img src="icon.png" alt=""><span>JUSTICE<b>.CA</b></span></div>
+  <label class="recherche">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="text" autocomplete="off" spellcheck="false"
+           placeholder="Écrivez votre question ou un mot… les sujets s'allument">
+    <span id="nb"></span>
+  </label>
+  <nav class="refs" id="refs"></nav>
+  <button class="quitter" id="quitter" title="Quitter">⏻</button>
+  <button class="fermer" id="fermer" title="Fermer (Échap)">✕</button>
+</header>
+
+<section class="resultats">
+  <span class="etiquette">RÉSULTATS</span>
+  <div id="res"></div>
+</section>
+
+<main id="rangees"></main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
